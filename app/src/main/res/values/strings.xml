@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">BMKG Cuaca Pekalongan</string>
+    <string name="select_village">Pilih Kelurahan</string>
+    <string name="sragi_district">Kecamatan Sragi, Kabupaten Pekalongan</string>
+    <string name="hourly_forecast">Prakiraan Per Jam</string>
+    <string name="daily_forecast">Prakiraan 5 Hari</string>
+    <string name="updated">Diperbarui: </string>
+    <string name="source_bmkg">Sumber: BMKG Indonesia</string>
+    <string name="failed_load">Gagal mengambil data cuaca</string>
+    <string name="rain_chance">% hujan</string>
+</resources>
